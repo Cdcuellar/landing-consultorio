@@ -86,32 +86,15 @@
           <p class="hero-today" id="hoy-estado" aria-live="polite">Lunes a viernes de 8:00 a. m. a 6:00 p. m. · Sábados hasta las 12:00 m.</p>
         </div>
 
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 480 400" class="dawn" focusable="false">
-            <defs>
-              <radialGradient id="g-sun" cx="50%" cy="100%" r="100%">
-                <stop offset="0" stop-color="#f7d2ab"/>
-                <stop offset="1" stop-color="#f2b98a"/>
-              </radialGradient>
-              <clipPath id="c-above">
-                <rect x="0" y="0" width="480" height="262"/>
-              </clipPath>
-            </defs>
-            <g clip-path="url(#c-above)">
-              <g class="dawn-rays">
-                <path d="M60 262a180 180 0 0 1 360 0" />
-                <path d="M100 262a140 140 0 0 1 280 0" />
-                <path d="M136 262a104 104 0 0 1 208 0" />
-              </g>
-              <circle class="dawn-sun" cx="240" cy="262" r="72" fill="url(#g-sun)"/>
-            </g>
-            <path class="dawn-horizon" d="M24 262h432"/>
-            <g class="dawn-lines">
-              <path d="M96 296h288"/>
-              <path d="M160 326h160"/>
-              <path d="M206 354h68"/>
-            </g>
-          </svg>
+        <div class="hero-art">
+          <figure class="hero-photo">
+            <picture>
+              <source type="image/webp" srcset="assets/img/sillon-600.webp 600w, assets/img/sillon-1000.webp 1000w" sizes="(min-width: 900px) 40vw, 86vw">
+              <img src="assets/img/sillon-1000.jpg" srcset="assets/img/sillon-600.jpg 600w, assets/img/sillon-1000.jpg 1000w" sizes="(min-width: 900px) 40vw, 86vw" width="1000" height="1250" loading="lazy" alt="Sillón odontológico blanco en un consultorio iluminado con luz natural de ventana">
+            </picture>
+          </figure>
+          <span class="hero-sun" aria-hidden="true"></span>
+          <span class="hero-horizon" aria-hidden="true"></span>
         </div>
       </div>
     </section>
@@ -172,6 +155,12 @@
           <h2 id="nosotros-title">Por qué elegirnos</h2>
           <p>Somos un equipo de odontología general y especialistas que trabaja con un mismo criterio: que entiendas tu diagnóstico y que la visita sea tranquila.</p>
           <p class="about-small">No hay dos bocas iguales. Por eso no hablamos de resultados antes de valorarte.</p>
+          <figure class="photo photo--about">
+            <picture>
+              <source type="image/webp" srcset="assets/img/consulta-700.webp 700w, assets/img/consulta-1200.webp 1200w" sizes="(min-width: 1000px) 38vw, 92vw">
+              <img src="assets/img/consulta-1200.jpg" srcset="assets/img/consulta-700.jpg 700w, assets/img/consulta-1200.jpg 1200w" sizes="(min-width: 1000px) 38vw, 92vw" width="1200" height="900" loading="lazy" alt="Odontólogo conversa con una paciente sentada en el sillón antes de iniciar la revisión">
+            </picture>
+          </figure>
         </div>
 
         <ul class="reasons" role="list">
@@ -359,6 +348,12 @@
           <h2 id="agendar-title">Agendar cita</h2>
           <p>Completa tus datos y te abriremos WhatsApp con el mensaje listo para enviar. Te confirmamos la hora disponible más cercana a tu preferencia.</p>
           <p class="book-small">Los campos marcados con <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> son obligatorios. Este sitio no guarda tus datos.</p>
+          <figure class="photo photo--book">
+            <picture>
+              <source type="image/webp" srcset="assets/img/sonrisa-700.webp 700w, assets/img/sonrisa-1100.webp 1100w" sizes="(min-width: 1000px) 34vw, 92vw">
+              <img src="assets/img/sonrisa-1100.jpg" srcset="assets/img/sonrisa-700.jpg 700w, assets/img/sonrisa-1100.jpg 1100w" sizes="(min-width: 1000px) 34vw, 92vw" width="1100" height="733" loading="lazy" alt="Primer plano de una mujer de cabello ondulado sonriendo">
+            </picture>
+          </figure>
         </div>
 
         <form class="form reveal" id="form-cita" novalidate>
@@ -436,7 +431,8 @@
         <li><a href="#" aria-label="Facebook (enlace de ejemplo)">Facebook</a></li>
         <li><a href="#" aria-label="TikTok (enlace de ejemplo)">TikTok</a></li>
       </ul>
-      <p class="footer-legal">© <span id="anio">2026</span> · Proyecto de demostración · Diseñado por Carlos Daniel Cuellar</p>
+      <p class="footer-credits">Fotos de <a href="https://unsplash.com/@katasha" target="_blank" rel="noopener">Katarzyna Zygnerska</a>, <a href="https://unsplash.com/@harold_angus" target="_blank" rel="noopener">Harold Hisona</a> y <a href="https://unsplash.com/@jblesly" target="_blank" rel="noopener">Lesly Juarez</a> en <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
+      <p class="footer-legal">©<span id="anio">2026</span> · Proyecto de demostración · Diseñado por Carlos Daniel Cuellar</p>
     </div>
   </footer>
 

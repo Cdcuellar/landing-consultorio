@@ -19,6 +19,7 @@ Landing page de demostración para un consultorio odontológico ficticio en Popa
 - JavaScript puro
 - Google Fonts (Albert Sans)
 - Íconos e ilustraciones SVG propios
+- Fotos de uso libre de Unsplash (Katarzyna Zygnerska, Harold Hisona y Lesly Juarez)
 
 No requiere instalación ni proceso de build: basta con abrir `index.html` en el navegador.
 
